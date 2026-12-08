@@ -139,7 +139,7 @@ test('Product is added to cart with requested quantity @master @sanity @regressi
     console.log('✅ ✔️ Product and quantity verified in the shopping cart!');
 });
 
-test('Complete customer shopping journey succeeds @master @sanity @regression @end-to-end @web', async ({ homePage, registerPage, loginPage, accountPage, searchPage, productPage, cartPage }) => {
+test('Complete customer shopping journey succeeds @master @sanity @regression @e2e @web', async ({ homePage, registerPage, loginPage, accountPage, searchPage, productPage, cartPage }) => {
     const timestamp = Date.now();
     const email = `journey${timestamp}@example.com`;
     const password = 'Test@123';
